@@ -1,0 +1,14 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# CSVs anuais do ONS: baixe com python -m src.extract
+data/raw/
+
+# Série limpa, regenerada por python -m src.transform
+data/processed/
+
+# Segredos (o projeto não usa, mas por garantia)
+.env

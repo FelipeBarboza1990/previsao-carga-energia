@@ -1,0 +1,23 @@
+[project]
+name = "previsao-carga-energia"
+version = "1.0.0"
+description = "Previsão da carga diária de energia do subsistema Sudeste/Centro-Oeste (ONS) para 30 dias: baselines, SARIMAX e gradient boosting com backtest."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "holidays==0.111",
+    "matplotlib==3.11.2",
+    "pandas==3.1.2",
+    "requests==2.34.2",
+    "scikit-learn==1.10.0",
+    "statsmodels==0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
