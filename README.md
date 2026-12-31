@@ -1,5 +1,7 @@
 # Previsão da carga de energia do Sudeste/Centro-Oeste
 
+[![Testes](https://github.com/FelipeBarboza1990/previsao-carga-energia/actions/workflows/tests.yml/badge.svg)](https://github.com/FelipeBarboza1990/previsao-carga-energia/actions/workflows/tests.yml)
+
 Projeto de séries temporais com dados abertos do ONS (Operador Nacional do Sistema Elétrico): baixa a carga de energia diária de 2018 a dez/2026, limpa a série, analisa tendência, sazonalidade, feriados e a queda da COVID, e compara modelos para prever os próximos 30 dias do subsistema Sudeste/Centro-Oeste, que inclui o estado do Rio de Janeiro.
 
 **Problema.** A carga de energia muda com o dia da semana, a estação do ano, os feriados e choques como a pandemia. Quem planeja a operação, compra energia ou acompanha o setor precisa de uma estimativa para as próximas semanas, e precisa saber quanto ela erra. A pergunta deste projeto é: **dá para prever a carga do Sudeste com 30 dias de antecedência e errar menos do que regras simples, como "repetir a semana passada"?** Para responder com honestidade, os modelos são testados em 12 previsões feitas como se estivéssemos no passado (backtest com origem móvel), sempre com dados só até a data da previsão.
